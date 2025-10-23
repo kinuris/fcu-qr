@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "fcu-qr"
+version = "0.1.0"
+description = ""
+authors = ["Chris <chrisdominic@filamer.edu.ph>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+qrcode = {extras = ["pil"], version = "^7.4.2"}
+pillow = "^10.0.0"
+click = "^8.1.7"
+
+[tool.poetry.scripts]
+fcu-qr = "fcu_qr.cli:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
